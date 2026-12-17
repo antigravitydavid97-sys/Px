@@ -1,0 +1,6 @@
+{
+  "name": "Capa Studio",
+  "description": "Editor fotográfico móvil por capas en modo oscuro con ajustes de color en vivo, pincel, recorte, texto y exportación.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
